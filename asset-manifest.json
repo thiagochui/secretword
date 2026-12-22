@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/react/secretword/static/css/main.34d8e7c2.css",
+    "main.js": "/react/secretword/static/js/main.3e9a560a.js",
+    "static/js/787.c74d0e55.chunk.js": "/react/secretword/static/js/787.c74d0e55.chunk.js",
+    "index.html": "/react/secretword/index.html",
+    "main.34d8e7c2.css.map": "/react/secretword/static/css/main.34d8e7c2.css.map",
+    "main.3e9a560a.js.map": "/react/secretword/static/js/main.3e9a560a.js.map",
+    "787.c74d0e55.chunk.js.map": "/react/secretword/static/js/787.c74d0e55.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.34d8e7c2.css",
+    "static/js/main.3e9a560a.js"
+  ]
+}
